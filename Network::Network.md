@@ -9,7 +9,8 @@ Constructs a Network. If no parameters are passed, a Network will be constructed
 other - A Network object whose contents will be copied.
 
 ## Return Value
-### Type: Network
+**Type: Network**
+
 the newly constructed Network object
 
 ## Example
