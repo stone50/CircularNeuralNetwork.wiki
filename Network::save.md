@@ -2,7 +2,7 @@
 save(std::string filename);
 ```
 ## Description
-Writes the current Network to the file _filename_.
+Writes the current Network object to the file _filename_.
 
 ## Parameters
 filename - The file name or file path to save the Network to.
