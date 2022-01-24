@@ -14,9 +14,11 @@ none
 
 ## Example
 ```
+#include <Windows.h>
 #include "Network.h"
 
 int main () {
+  srand((unsigned int)time(NULL));
   Network net = Network::load("Local Network.txt");  // constructs a Network object with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
   net.randomize();                                   // randomizes all values within net
   return 0;
