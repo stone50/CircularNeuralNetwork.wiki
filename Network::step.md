@@ -12,7 +12,7 @@ Calculates the values of the nodes of the current Network object. A step consist
 none
 
 ## Return Value
-**Type: Void**
+**Type: void**
 
 none
 
