@@ -1,4 +1,3 @@
-# Network::Network
 ```
 Network();
 Network(Network);
