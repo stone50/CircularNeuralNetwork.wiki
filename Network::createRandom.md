@@ -12,7 +12,8 @@ middle_node_count - The number of middle nodes to initialize.
 output_node_count - The number of output nodes to initialize.
 
 ## Return Value
-### Type: Network
+**Type: Network**
+
 the newly constructed Network object with the given number of input nodes, middle nodes, and output nodes
 
 ## Example
