@@ -12,7 +12,7 @@ Makes the current Network object start thinking. When a Network object thinks, i
 none
 
 ## Return Value
-**Type: Void**
+**Type: void**
 
 none
 
