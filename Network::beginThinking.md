@@ -2,7 +2,7 @@
 beginThinking();
 ```
 ## Description
-Makes the current Network object continuously call step().
+Makes the current Network object start thinking. When a Network object thinks, it continuously calls step().
 
 **Note: This function is for multithreaded use only. Attempting to call this function without the use of multiple threads will result in an infinite loop or other unexpected behavior.**
 
