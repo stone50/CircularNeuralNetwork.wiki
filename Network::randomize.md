@@ -8,7 +8,7 @@ Sets all values, weights, and biases within the current Network object to random
 none
 
 ## Return Value
-**Type: Void**
+**Type: void**
 
 none
 
