@@ -21,7 +21,7 @@ the newly constructed Network object with the given number of input nodes, middl
 #include "Network.h"
 
 int main () {
-  Network net = Network::createRandom(3, 10, 3); // constructs Network with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
+  Network net = Network::createRandom(3, 10, 3); // constructs a Network with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
   return 0;
 }
 ```
