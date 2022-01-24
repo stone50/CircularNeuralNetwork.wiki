@@ -17,7 +17,7 @@ none
 #include "Network.h"
 
 int main () {
-  Network net = Network::createRandom(3, 10, 3);                     // constructs Network with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
+  Network net = Network::createRandom(3, 10, 3);                     // constructs a Network object with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
   net.save("Local Network.txt");                                     // writes net to a file named "Local Network.txt" located in the current directory
   net.save("C:\\Users\\Lorem Ipsum\\Desktop\\Desktop Network.txt");  // writes net to a file named "Desktop Network.txt" located on the user's desktop
   return 0;
