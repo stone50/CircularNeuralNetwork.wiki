@@ -8,7 +8,7 @@ Writes the current Network object to the file _filename_.
 filename - The file name or file path to save the Network to.
 
 ## Return Value
-**Type: Void**
+**Type: void**
 
 none
 
