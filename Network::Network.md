@@ -18,8 +18,8 @@ the newly constructed Network object
 #include "Network.h"
 
 int main () {
-  Network first_net = Network();            // constructs an empty Network and stores it in first_net
-  Network second_net = Network(first_net);  // constructs a Network with the same contents as first_net and stores it in second_net
+  Network first_net = Network();            // constructs an empty Network object and stores it in first_net
+  Network second_net = Network(first_net);  // constructs a Network object with the same contents as first_net and stores it in second_net
   return 0;
 }
 ```
