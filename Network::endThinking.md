@@ -8,7 +8,7 @@ Makes the current Network object stop thinking.
 none
 
 ## Return Value
-**Type: Void**
+**Type: void**
 
 none
 
