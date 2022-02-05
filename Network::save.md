@@ -14,7 +14,7 @@ none
 
 ## Example
 ```
-#include "Network.h"
+#include <CNeuralNet.h>
 
 int main () {
   Network net = Network::createRandom(3, 10, 3);                     // constructs a Network object with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
