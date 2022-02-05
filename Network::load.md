@@ -14,7 +14,7 @@ the Network object loaded from _filename_
 
 ## Example
 ```
-#include "Network.h"
+#include <CNeuralNet.h>
 
 int main () {
   Network local_net = Network::load("Local Network.txt");                                       // loads a Network object from a file named "Local Network.txt" located in the current directory and stores it in local_net
