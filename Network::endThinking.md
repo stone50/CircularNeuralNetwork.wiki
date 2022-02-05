@@ -17,7 +17,7 @@ none
 #include <iostream>
 #include <thread>
 #include <Windows.h>
-#include "Network.h"
+#include <CNeuralNet.h>
 
 using namespace std;
 
@@ -28,7 +28,8 @@ int main() {
   thread thinking_thread([&]() {net.beginThinking()});  // creates a new thread called thinking_thread and makes net begin thinking on it
   
   for (int i = 0; i < 10; i++) {
-    net.sendInputs(vector<float>{ 3.14 });              // sends a vector of inputs to net
+    float inputs[] = { 3.14 };
+    net.sendInputs(inputs);                             // sends a vector of inputs to net
     Sleep(10);
     cout << "Output: " << net.getOutputAt(0) << endl;   // prints the output at index 0 of net to the console
   }
