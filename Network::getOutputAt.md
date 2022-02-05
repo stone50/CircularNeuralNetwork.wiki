@@ -15,7 +15,7 @@ the current value of the output node at index _index_
 ## Example
 ```
 #include <iostream>
-#include "Network.h"
+#include <CNeuralNet.h>
 
 using namespace std;
 
