@@ -8,6 +8,8 @@ Calculates the values of the nodes of the current Network object. A step consist
 3. the middle nodes update their current values based on the values sent from the input nodes and from the other middle nodes
 4. the output nodes update their current values based on the values sent from the middle nodes
 
+Will immediately return if the network is thinking.
+
 ## Parameters
 none
 
@@ -18,7 +20,7 @@ none
 
 ## Example
 ```
-#include "Network.h"
+#include <CNeuralNet.h>
 
 int main () {
   Network net = Network::createRandom(3, 10, 3);  // constructs a Network object with 3 input nodes, 10 middle nodes, and 3 output nodes, and stores it in net
