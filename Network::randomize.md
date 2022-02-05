@@ -15,7 +15,7 @@ none
 ## Example
 ```
 #include <Windows.h>
-#include "Network.h"
+#include <CNeuralNet.h>
 
 int main () {
   srand((unsigned int)time(NULL));
