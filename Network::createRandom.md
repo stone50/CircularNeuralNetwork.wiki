@@ -19,7 +19,7 @@ the newly constructed Network object with the given number of input nodes, middl
 ## Example
 ```
 #include <Windows.h>
-#include "Network.h"
+#include <CNeuralNet.h>
 
 int main () {
   srand((unsigned int)time(NULL));
