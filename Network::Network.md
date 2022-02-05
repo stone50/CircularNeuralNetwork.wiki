@@ -15,7 +15,7 @@ the newly constructed Network object
 
 ## Example
 ```
-#include "Network.h"
+#include <CNeuralNet.h>
 
 int main () {
   Network first_net = Network();            // constructs an empty Network object and stores it in first_net
