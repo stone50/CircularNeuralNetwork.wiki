@@ -1,4 +1,4 @@
-# Welcome to the CircularNeuralNetwork wiki!
+# Welcome to the Circular Neural Network wiki!
 
 This library is for the use of a special kind of neural network. In this neural network, all hidden nodes (middle nodes) are connected. This produces a few effects that make it different from a feed-forward neural network. First, given a complex enough network, outputs produced from a set of inputs will not necessarily be the same as outputs produced from the same set of inputs after any number of iterations. Second, the network does not require inputs to produce outputs. These two effects combined, provide for a network whose decisions can change based on past decisions. While this kind of network does not exactly imitate the functions of a brain, it is a slightly more accurate representation of how brains think.
 
@@ -19,7 +19,7 @@ int main() {
   net.sendInputs(inputs);
   net.step();
   
-  cout << "Output: " << net.getOutputAt(0) << endl;
+  cout << "Output: " << net.getOutputs()[0] << endl;
   return 0;
 }
 ```
@@ -42,7 +42,7 @@ int main() {
     float inputs[] = { 3.14 };
     net.sendInputs(inputs);
     Sleep(10);
-    cout << "Output: " << net.getOutputAt(0) << endl;
+    cout << "Output: " << net.getOutputs()[0] << endl;
   }
   
   net.endThinking();
