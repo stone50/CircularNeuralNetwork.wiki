@@ -6,14 +6,11 @@ A circular neural network can be used either with a single thread or multiple th
 
 Single Thread
 ```
-#include <iostream>
 #inlcude <CNeuralNet.h>
 
 using namespace std;
 
 int main() {
-  srand((unsigned int)time(NULL));
-  
   Network net = Network::createRandom(1, 10, 1);
   float inputs[] = { 3.14 };
   net.sendInputs(inputs);
@@ -25,7 +22,6 @@ int main() {
 ```
 Multiple Threads
 ```
-#include <iostream>
 #include <thread>
 #include <Windows.h>
 #include <CNeuralNet.h>
@@ -33,8 +29,6 @@ Multiple Threads
 using namespace std;
 
 int main() {
-  srand((unsigned int)time(NULL));
-  
   Network net = Network::createRandom(1, 10, 1);
   thread thinking_thread([&]() {net.beginThinking()});
   
