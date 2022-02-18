@@ -1,5 +1,5 @@
 ```
-getOutputs();
+float* getOutputs();
 ```
 ## Description
 Gets the current values of the output nodes of the current Network object.
