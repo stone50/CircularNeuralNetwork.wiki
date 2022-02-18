@@ -1,5 +1,5 @@
 ```
-sendInputs(float inputs[]);
+void sendInputs(const float inputs[]);
 ```
 ## Description
 Sets the current values of the input nodes of the current Network object to the values in _inputs_.
@@ -14,9 +14,7 @@ none
 
 ## Example
 ```
-#include <iostream>
 #include <thread>
-#include <Windows.h>
 #include <CNeuralNet.h>
 
 using namespace std;
