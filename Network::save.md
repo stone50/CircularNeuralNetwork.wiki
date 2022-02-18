@@ -1,5 +1,5 @@
 ```
-save(std::string filename);
+bool save(const char* filename);
 ```
 ## Description
 Writes the current Network object to the file _filename_.
@@ -8,9 +8,9 @@ Writes the current Network object to the file _filename_.
 filename - The file name or file path to save the Network to.
 
 ## Return Value
-**Type: void**
+**Type: bool**
 
-none
+`false` if the Network object is already thinking, otherwise `true`
 
 ## Example
 ```
