@@ -1,5 +1,5 @@
 ```
-step();
+bool step();
 ```
 ## Description
 Calculates the values of the nodes of the current Network object. A step consists of:
@@ -14,9 +14,9 @@ Will immediately return if the network is thinking.
 none
 
 ## Return Value
-**Type: void**
+**Type: bool**
 
-none
+`false` if the Network object is already thinking, otherwise `true`
 
 ## Example
 ```
