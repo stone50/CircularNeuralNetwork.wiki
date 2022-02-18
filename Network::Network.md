@@ -1,12 +1,23 @@
 ```
-Network();
-Network(Network other);
+(1) Network Network();
+(2) Network Network(Network other);
+(3) Network Network(unsigned int input_node_count, unsigned int middle_node_count, unsigned int output_node_count);
 ```
 ## Description
-Constructs a Network. If no parameters are passed, a Network will be constructed with 0 input nodes, 0 middle nodes, and 0 output nodes. If a Network is passed as a parameter, a Network will be constructed that has the same contents as the given Network.
+(1) Constructs a Network with 0 input nodes, 0 middle nodes, and 0 output nodes.
+
+(2) Constructs a Network that has the same contents as the given Network.
+
+(3) Constructs a Network with _input_node_count_ input nodes, _middle_node_count_ middle nodes, and _output_node_count_ output nodes. All values are initialized to 0.
 
 ## Parameters
-other - A Network object whose contents will be copied.
+(2) other - A Network object whose contents will be copied.
+
+(3) input_node_count - The number of input nodes to initialize.
+
+middle_node_count - The number of middle nodes to initialize.
+
+output_node_count - The number of output nodes to initialize.
 
 ## Return Value
 **Type: Network**
@@ -20,6 +31,7 @@ the newly constructed Network object
 int main () {
   Network first_net = Network();            // constructs an empty Network object and stores it in first_net
   Network second_net = Network(first_net);  // constructs a Network object with the same contents as first_net and stores it in second_net
+  Network third_net = Network(3, 10, 3);    // constructs a Network object with 3 input nodes, 10 middle nodes, and 3 output nodes and stores it in third_net
   return 0;
 }
 ```
