@@ -10,9 +10,9 @@ Makes the current Network object start thinking. When a Network object thinks, i
 none
 
 ## Return Value
-**Type: void**
+**Type: bool**
 
-none
+`false` if the Network object is already thinking, otherwise `true`
 
 ## Example
 ```
