@@ -1,5 +1,5 @@
 ```
-beginThinking();
+bool beginThinking();
 ```
 ## Description
 Makes the current Network object start thinking. When a Network object thinks, it continuously calls step(). Call `endThinking()` to make the current Network object stop thinking. While a Network object is thinking, only calls to `endThinking()`, `sendInputs()`, and `getOutputs()` will do anything. All other functions will return `false` if called by a thinking Network.
