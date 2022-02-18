@@ -1,5 +1,5 @@
 ```
-createRandom(unsigned int input_node_count, unsigned int middle_node_count, unsigned int output_node_count);
+Network createRandom(unsigned int input_node_count, unsigned int middle_node_count, unsigned int output_node_count);
 ```
 ## Description
 Constructs a Network with _input_node_count_ input nodes, _middle_node_count_ middle nodes, and _output_node_count_ output nodes. Input nodes are initialized with values of 0 and weights of random floating-point numbers between -1 and 1. Middle nodes and output nodes are initialized with values and weights of random floating-point numbers between -1 and 1.
