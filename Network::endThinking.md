@@ -1,5 +1,5 @@
 ```
-endThinking();
+void endThinking();
 ```
 ## Description
 Makes the current Network object stop thinking.
