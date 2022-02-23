@@ -1,5 +1,5 @@
 ```
-bool mutate(float scale);
+bool mutate(const float scale);
 ```
 ## Description
 Adjusts all weights and biases in the current Network object by a random floating-point number between -_scale_ and _scale_. Weights and biases will never fall outside the range -1 to 1.
