@@ -1,7 +1,7 @@
 ```
 (1) Network Network();
 (2) Network Network(const Network& other);
-(3) Network Network(unsigned int input_node_count, unsigned int middle_node_count, unsigned int output_node_count);
+(3) Network Network(const unsigned int input_node_count, const unsigned int middle_node_count, const unsigned int output_node_count);
 ```
 ## Description
 (1) Constructs a Network with 0 input nodes, 0 middle nodes, and 0 output nodes.
@@ -20,9 +20,9 @@ middle_node_count - The number of middle nodes to initialize.
 output_node_count - The number of output nodes to initialize.
 
 ## Return Value
-**Type: Network**
+**Type: N/A**
 
-the newly constructed Network object
+none
 
 ## Example
 ```
