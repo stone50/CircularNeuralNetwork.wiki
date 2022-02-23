@@ -1,6 +1,6 @@
 ```
 (1) Network Network();
-(2) Network Network(Network other);
+(2) Network Network(const Network& other);
 (3) Network Network(unsigned int input_node_count, unsigned int middle_node_count, unsigned int output_node_count);
 ```
 ## Description
