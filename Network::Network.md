@@ -6,7 +6,7 @@
 ## Description
 (1) Constructs a Network with 0 input nodes, 0 middle nodes, and 0 output nodes.
 
-(2) Constructs a Network that has the same contents as the given Network.
+(2) Constructs a Network that has the same contents as the given Network. Constructs an empty Network if _other_ is thinking.
 
 (3) Constructs a Network with _input_node_count_ input nodes, _middle_node_count_ middle nodes, and _output_node_count_ output nodes. All values are initialized to 0.
 
